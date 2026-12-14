@@ -1,0 +1,65 @@
+# BASH is a line interface shell program used in Linux and macOS 
+#Some basic commands include 
+# print working directory 
+
+pwd 
+
+# list contents; displays contents and files in directory
+ls 
+
+#change directory 
+cd 
+#move up one level 
+cd..
+
+# FOR FILE AND DOCUMENT MANAGEMENT 
+#make directory 
+mkdir
+
+#create file 
+touch notes.txt
+
+#duplicate a file or a folder 
+cp file.txt 
+cp -r dir1 dir2
+
+#move, rename 
+mv
+mv old.txt new.txt
+
+#permanently delete files 
+rm 
+rm unwanted.txt
+rm -rf old_folder
+
+#READING AND SEARCHING TEXT 
+
+#print entire content of a file to a directory 
+cat 
+
+#open large files 
+less 
+
+#show the first (head) or last (tail) 10 lines of a file 
+head/tail 
+tail -n 20 app.log #last 20 files 
+
+#find specific patterns in a text file 
+grep 
+
+#seach for files, folders, etc 
+find 
+
+# to clear screen 
+clear #wipes everything 
+
+#to show commands recently used 
+history 
+
+#SHORTCUTS 
+#stop commands that are currently running 
+ctrl + c
+
+# to create/see bash script 
+#!/bin/bash
+
