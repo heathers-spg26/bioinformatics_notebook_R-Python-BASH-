@@ -1,0 +1,40 @@
+#Move up one directory level
+cd..
+#Change to the home directory
+cd~
+#Switch to the previous directory
+cd-
+#Change to the root directory
+cd /
+
+# to display a simple massage 
+echo 
+echo " hello" #example 
+
+# cp command can be used differently 
+cp - v #shows files being copied 
+cp - r # copy files and folders inside a directory 
+cp - i #ask before replacing files 
+cp - u #copy only if the source is newer
+
+# Redirection lets you send that output somewhere else, like a file.
+>    # write output to a file (replace the file)
+>>   # add output to the end of a file
+<    #read input from a file
+2>   # write error messages to a file
+
+
+#A pipe (|) sends the output of one command directly into the next command
+
+cat fruits.txt | head -n 2  # example
+apple
+banana
+
+
+#You can connect as many commands as you like. Each one works on the output of the one before it.
+This sorts the fruits, then uniq removes the duplicate lines
+
+sort fruits.txt | uniq #example
+apple
+banana
+cherry
