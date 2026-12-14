@@ -1,6 +1,6 @@
 # BASH is a line interface shell program used in Linux and macOS 
 #Some basic commands include 
-# print working directory 
+# prints working directory 
 
 pwd 
 
