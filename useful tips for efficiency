@@ -1,9 +1,12 @@
 #Move up one directory level
 cd..
+
 #Change to the home directory
 cd~
+
 #Switch to the previous directory
 cd-
+
 #Change to the root directory
 cd /
 
