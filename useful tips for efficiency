@@ -41,3 +41,16 @@ sort fruits.txt | uniq #example
 apple
 banana
 cherry
+
+#You can use conditional logic (if/else) to handle decisions and errors
+For example, when working with numbers
+
+#!/bin/bash
+
+count=12
+
+if (( count > 10 )); then
+    echo "The number is greater than 10."
+else
+    echo "The number is 10 or less."
+fi
