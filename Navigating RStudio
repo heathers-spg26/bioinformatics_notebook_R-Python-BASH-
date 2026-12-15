@@ -1,3 +1,23 @@
+# Installing R
+
+Install R: Go to https://cran.r-project.org choose your operating system (Windows, macOS, or Linux), and run the installer with the default settings.
+Install RStudio Desktop: Go to https://posit.co/downloads, download the free RStudio Desktop installer for your system, and run it.
+Open RStudio. It should detect R automatically. Confirm by typing R.version.string in the console.
+
+# Common issues
+
+Installing RStudio without R:
+RStudio will open but show an error that R can't be found. Install R first, then restart RStudio.
+Wrong installer for your system:
+Check whether you're on Windows or Mac, and for Macs, whether you have M1/M2/M3 chip.
+Outdated operating system:
+The latest RStudio may not support older versions of Windows or macOS. Update your OS or download an older RStudio release.
+Version mismatch:
+An old R version with a new RStudio (or the reverse) can cause warnings or crashes.
+
+
+
+
 # Source Pane (Upper left)
 ## Where you write, edit, and save .R scripts, Quarto/R Markdown documents, and data files.
 ## Tip 1: Run code without copy-pasting. Highlight lines (or just place your cursor on a single line) and press Ctrl + Enter (Cmd + Return on Mac) to send them straight to the Console
