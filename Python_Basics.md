@@ -207,3 +207,29 @@ Functions can also accept parameters:
 ```
 
 ------------------------------------------------------------------------
+## Installing and Importing Libraries (Bioingormatics)
+
+Installing and Importing Libraries
+Python libraries contain additional tools and functions that expand what Python can do.
+
+Installing Libraries
+Many libraries can be installed using pip.
+
+For example, in a terminal:
+
+python -m pip install biopython
+Importing Libraries
+After installing a library, you can import it into your Python script.
+
+For example:
+
+from Bio.Seq import Seq
+
+dna = Seq("ATGCGTAC")
+
+print(dna.reverse_complement())
+Output:
+
+GTACGCAT
+Here, Biopython calculates the reverse complement of a DNA sequence.
+------------------------------------------------------------------------
